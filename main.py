@@ -8,7 +8,7 @@ Deterministic, standard library only, no network access.
 import os
 from pathlib import Path
 
-ENTRY = "One kilo of dough, 90g of protein, zero guilt: this is a pizza that eats like a cheat meal and works like a meal plan. A crisp, high-protein crust piled with tomato, mozzarella, chicken and spinach \u2014 baked in 12 minutes, sliced into 8, gone in 5. No cauliflower pretending to be bread, no sad diet toppings: real dough, real cheese, real fuel. Make it once and your delivery app will file a missing-person report."
+ENTRY = "One kilo of dough, 90g of protein, zero guilt: this is a pizza that eats like a cheat meal and works like a meal plan. A crisp, high-protein crust piled with tomato, mozzarella, chicken and spinach \u2014 baked in 12 minutes, sliced into 8, gone in 5. No cauliflower cosplaying as bread, no sad diet toppings: real dough, real cheese, real fuel. Make it once and your delivery app will file a missing-person report."
 
 MAX_CHARS = 600
 
